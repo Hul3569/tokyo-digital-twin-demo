@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node modules (将来的に使う可能性)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ビルドファイル
+dist/
+build/
+
+# 環境変数
+.env
+.env.local
+
+# ログファイル
+*.log
